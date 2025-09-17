@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bikesh Maharjan - Junior Web Developer</title>
+    <link rel="stylesheet" href="2.css">
+    <script src="https://kit.fontawesome.com/f9d255e2b6.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="conatiner">
+    <nav>
+      <img src="images/logo.jpg" class="logo">
+      <ul>
+        <li><a href="./index.html" class="hm">𝐻𝑜𝓂𝑒</a></li>
+      <li><a href="./1.1.html" class="hm">𝐴𝑏𝑜𝑢𝑡 𝑈𝑠</a></li>
+      <li><a href="./1.2.html" class="hm">𝑆𝑒𝑟𝑣𝑖𝑐𝑒𝑠</a></li>
+      <li><a href="./1.3.html" class="hm">𝑀𝑦 𝑤𝑜𝑟𝑘</a></li>
+      <li><a href="./1.4.html" class="hm">𝐶𝑜𝑛𝑡𝑎𝑐𝑡 𝑈𝑠</a></li>
+      </ul>
+    </nav>
+</div>
+<div id="about">
+    <div class="container">
+      <div class="row">
+        <div class="about-col-1">
+        <img src="images/user.png">
+    </div>
+    <div class="about-col-2">
+      <h1 class="sub-title">About Me</h1>
+      <p>Know more about me !!!</p>
+
+      <div class="tab-titles">
+        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+        <p class="tab-links" onclick="opentab('education')">Education</p>  
+      </div>
+      <div class="tab-contents active-tab" id="skills">
+        <ul>
+          <li><span>Designing</span><br>web-designing,Road-designing,Ui/Ux Designing etc..</li>
+          <li><span>programming language</span><br>C++,java,python,Java-script,php etc..</li>
+        </ul>
+      </div>
+      <div class="tab-contents" id="experience">
+        <ul>
+          <li><span>Designing App</span><br>"I've been a part of Malla Group Engineering Associates Pvt Ltd. for the past two years. During this time, I've been actively involved in various projects, tasks, and responsibilities within my role. This experience has allowed me to contribute to the company's overall goals, demonstrating my commitment and stability in employment.
+  
+            Working here has provided me with valuable opportunities to develop and enhance my professional skills. Additionally, over the past two years, I've had the chance to build strong relationships with my colleagues and superiors, fostering a collaborative and positive work environment. Overall, my time at Malla Group Engineering Associates has been instrumental in my professional growth and has contributed to my understanding of the industry and the company's objectives."</li>
+          <li><span>programming language</span><br>Since 2021, I've immersed myself in coding, cultivating proficiency in various programming languages that form a diverse skill set. Primarily, I excel in Python, recognized for its versatility, readability, and user-friendly nature. Complementing this, I possess a robust understanding of C++, a potent language employed in system-level programming and game development. Additionally, my proficiency extends to Java, known for platform independence and object-oriented features, and JavaScript, a pivotal tool for elevating user interfaces and crafting dynamic web content.
+  
+            Further expanding my repertoire, I navigate PHP, a server-side scripting language integral to web development, enabling the construction of resilient and dynamic websites. This extensive array of programming languages underscores my dedication to remaining versatile and adaptable in the continually evolving landscape of software development. Through this journey, I've harnessed the power of various languages, contributing to my well-rounded expertise in the field.</li>
+        </ul>
+      </div>
+      <div class="tab-contents" id="education">
+        <ul>
+          <li><span>+2</span><br>I have successfully completed my +2 education at South Western State College, marking a significant milestone in my academic journey. During my time at the college, I engaged in a diverse range of subjects, acquiring a well-rounded education that has equipped me with valuable knowledge and skills. The supportive learning environment, experienced faculty, and comprehensive curriculum at South Western State College have played a crucial role in shaping my educational foundation. This completion signifies not only academic achievement but also personal growth, preparing me for the next phase of my educational and professional endeavors with a solid educational background from an esteemed institution.</li>
+          <li><span>Bachelor</span><br>I am currently enrolled in my second year at Herald College, actively pursuing my education. This period of study has allowed me to delve deeper into my chosen field, gaining a comprehensive understanding of the subjects and honing essential skills. Herald College provides a dynamic learning environment, and my academic journey here has been marked by engaging courses, supportive faculty, and opportunities for personal and professional growth. As a second-year student, I am immersed in a curriculum that aligns with my academic and career aspirations, preparing me for the challenges and successes that lie ahead in my educational journey.
+  
+  
+  
+  
+  
+          </li>
+        </ul>
+      </div>
+    </div>
+    </div>
+  </div>
+  </div>
+<script>
+
+    var tablinks = document.getElementsByClassName("tab-links");
+    var tabcontents = document.getElementsByClassName("tab-contents");
+     
+    function opentab(tabname){
+      for(tablink of tablinks){
+        tablink.classList.remove("active-link");
+      }
+      for(tabcontent of tabcontents){
+        tabcontent.classList.remove("active-tab");
+      }
+      event.currentTarget.classList.add("active-link");
+      document.getElementById(tabname).classList.add("active-tab");
+    }
+  </script>
+  </body>
+  </html>
